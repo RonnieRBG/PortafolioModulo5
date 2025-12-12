@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee" version="6.0">
+  <display-name>BibliotecaApp</display-name>
+
+  <servlet>
+    <servlet-name>CatalogoController</servlet-name>
+    <servlet-class>com.biblioteca.web.controllers.CatalogoController</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>CatalogoController</servlet-name>
+    <url-pattern>/Catalogo</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>SolicitudController</servlet-name>
+    <servlet-class>com.biblioteca.web.controllers.SolicitudController</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>SolicitudController</servlet-name>
+    <url-pattern>/Solicitud</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>AdminController</servlet-name>
+    <servlet-class>com.biblioteca.web.controllers.AdminController</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>AdminController</servlet-name>
+    <url-pattern>/Admin</url-pattern>
+  </servlet-mapping>
+
+  <welcome-file-list>
+    <welcome-file>Catalogo</welcome-file>
+  </welcome-file-list>
+</web-app>
